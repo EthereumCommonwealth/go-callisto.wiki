@@ -32,6 +32,13 @@ you can run geth with interactive console with
 
 `geth console`
 
+
+## Running Geth Testnet 3.0
+
+you can run geth with interactive console with 
+
+`geth --testnet console`
+
 ## Community and Support
 
 Callisto Network on social media
