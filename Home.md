@@ -8,7 +8,7 @@ Supported Platforms are Mac OS, Linux, and windows.
 At the moment, supported installation is from the source.
 Go-Callisto Requirement minimum Golang version 1.8
 
-Clone the go-callisto
+Clone the Go-Callisto
 
 `git clone -b CLO/1.0 https://github.com/EthereumCommonwealth/go-callisto.git`
 
@@ -25,12 +25,6 @@ Copy binary file to local bin file
 
 `cp build/bin/* /usr/local/bin/`
 
-
-## Running Geth
-
-you can run geth with interactive console with 
-
-`geth console`
 
 
 ## Running Geth Testnet 3.0
