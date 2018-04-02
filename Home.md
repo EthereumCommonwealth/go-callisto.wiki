@@ -27,7 +27,7 @@ Copy binary file to local bin file
 
 
 
-## Running Geth Testnet 3.0
+## Running Go-Callisto Testnet 3.0
 
 you can run geth with interactive console with 
 
