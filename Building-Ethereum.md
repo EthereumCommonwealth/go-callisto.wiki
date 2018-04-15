@@ -5,21 +5,21 @@ The requirements for building the Callisto Network's **geth** executable binary 
 
 
 
-## Installing Golang version 1.9
+## Installing Golang version 1.10
 
 1.  Verify that operating system is up to date
 
-     `sudo apt-get update`
+     `sudo apt update`
 
-     `sudo apt-get -y upgrade`
+     `sudo apt -y upgrade`
 
 2.  Download Golang
 
-     `sudo curl -O https://storage.googleapis.com/golang/go1.9.linux-amd64.tar.gz`
+     `sudo curl -O https://storage.googleapis.com/golang/go1.10.linux-amd64.tar.gz`
 
 3.  Unpack Golang
 
-     `sudo tar -xvf go1.9.linux-amd64.tar.gz`
+     `sudo tar -xvf go1.10.linux-amd64.tar.gz`
 
 4.  Move created "Go" folder to /usr/local/ directory
 
@@ -47,7 +47,7 @@ The requirements for building the Callisto Network's **geth** executable binary 
 
      `go version`
 
-If the return reads `go version go1.9 linux/amd64` or similar, proceed.
+If the return reads `go version go1.10 linux/amd64` or similar, proceed.
 
 
 ## Installing GNU C compiler
