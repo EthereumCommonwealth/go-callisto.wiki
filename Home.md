@@ -33,6 +33,12 @@ you can run geth with interactive console with
 
 `geth --testnet console`
 
+## Running Go-Callisto Mainnet
+
+you can run geth with interactive console with 
+
+`geth console`
+
 ## Community and Support
 
 Callisto Network on social media
