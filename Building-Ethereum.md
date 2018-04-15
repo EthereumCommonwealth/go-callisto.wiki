@@ -1,7 +1,7 @@
 # Building the official Go implementation of the Ethereum protocol for Callisto Network
 
 
-The requirements for building the Callisto Network's **geth** executable binary are that Golang 1.9 or higher and a C/C++ compiler be installed.
+The requirements for building the Callisto Network's **geth** executable binary are that Golang 1.10 or higher and a C/C++ compiler be installed.
 
 
 
