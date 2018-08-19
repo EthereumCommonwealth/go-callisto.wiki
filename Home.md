@@ -8,7 +8,7 @@ Supported Platforms are Mac OS, Linux, and windows.
 At the moment, supported installation is from the source.
 Go-Callisto Requirement minimum Golang version 1.9.4
 
-## Instalation in Linux (Ubuntu 16.04) for linux, windows and MacOS Binary
+## Installation in Linux (Ubuntu 16.04) for linux, windows and MacOS Binary
 
 
 ### Install Go
