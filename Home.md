@@ -122,4 +122,4 @@ Facebook: https://www.facebook.com/callistonetwork
 
 Discord: https://discord.gg/fGdPSA2
 
-Telegram: https://t.me/CallistoNetwork
+Telegram: https://t.me/CallistoNet
