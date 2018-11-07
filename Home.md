@@ -51,7 +51,7 @@ Check Go Version with
 ### Clone Go-Callisto 
 
 
-`git clone -b CLO/1.0 https://github.com/EthereumCommonwealth/go-callisto.git`
+`git clone -b master https://github.com/EthereumCommonwealth/go-callisto.git`
 
 `cd go-callisto`
 
